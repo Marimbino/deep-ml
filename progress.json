@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:51:04.976Z",
+  "generated_at": "2026-12-04T11:54:42.659Z",
   "items": {
     "problem:10": {
       "kind": "problem",
@@ -59,6 +59,17 @@
       "path": "math/0023-law-of-large-numbers-and-central-limit-theorem",
       "first_solved_at": "2026-12-04T11:51:05.113Z",
       "last_pushed_at": "2026-12-04T11:51:05.113Z"
+    },
+    "math:20": {
+      "kind": "math",
+      "id": "20",
+      "title": "Bayes' Theorem",
+      "difficulty": "medium",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/20",
+      "path": "math/0020-bayes-theorem",
+      "first_solved_at": "2026-12-04T11:54:43.128Z",
+      "last_pushed_at": "2026-12-04T11:54:43.128Z"
     }
   }
 }
