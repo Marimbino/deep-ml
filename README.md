@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**4** solved · 2 problems · 0 labs · 2 math · 0 intuition
+**5** solved · 2 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-04 | [solution](math/0001-derivatives-and-gradients) |
 | [Common Distributions I: Bernoulli, Binomial, Uniform](https://www.deep-ml.com/math-problems/21) | medium | 2026-12-04 | [solution](math/0021-common-distributions-i-bernoulli-binomial-uniform) |
+| [Law of Large Numbers and Central Limit Theorem](https://www.deep-ml.com/math-problems/23) | medium | 2026-12-04 | [solution](math/0023-law-of-large-numbers-and-central-limit-theorem) |
 
 ---
 
