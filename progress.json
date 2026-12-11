@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:54:42.659Z",
+  "generated_at": "2026-12-11T16:35:53.366Z",
   "items": {
     "problem:10": {
       "kind": "problem",
@@ -70,6 +70,19 @@
       "path": "math/0020-bayes-theorem",
       "first_solved_at": "2026-12-04T11:54:43.128Z",
       "last_pushed_at": "2026-12-04T11:54:43.128Z"
+    },
+    "intuition:as-the-crow-flies": {
+      "kind": "intuition",
+      "id": "as-the-crow-flies",
+      "title": "As the crow flies",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/as-the-crow-flies",
+      "path": "intuition/as-the-crow-flies-as-the-crow-flies",
+      "first_solved_at": "2026-12-11T16:35:52.333Z",
+      "last_pushed_at": "2026-12-11T16:35:52.333Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
